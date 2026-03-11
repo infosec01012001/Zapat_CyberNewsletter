@@ -1,0 +1,15 @@
+{
+  "name": "zapat-cyber-newsletter",
+  "version": "1.0.0",
+  "description": "Zapat CyberNewsletter - AI Security Research and Reports",
+  "scripts": {
+    "generate-pdf": "node scripts/generate-pdf.js",
+    "test": "node scripts/generate-pdf.test.js"
+  },
+  "keywords": ["cybersecurity", "ai-security", "newsletter"],
+  "author": "Zapat CyberNewsletter",
+  "license": "ISC",
+  "dependencies": {
+    "pdfkit": "^0.17.2"
+  }
+}
